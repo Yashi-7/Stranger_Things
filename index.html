@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stranger-Things</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Raleway&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <nav class="nav-bar">
+    <div class="logo">
+        <img src="logo-removebg-preview.png">
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#characters">Characters</a></li>
+      <li><a href="#quiz">Quiz</a></li>
+      <li><a href="#about">About Me</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero-section" id="home">
+    <div class="hero-content">
+      <div class="left-cont">
+      <h1>Welcome to Hawkins!</h1>
+      <p>In the quiet town of Hawkins, nothing is ever truly normal. When the lights flicker and the air turns cold, the shadows come alive with secrets untold. Step into the Upside Down, where every corner hides a mystery and every moment tests your courage. Are you ready to uncover the truth?</p>
+      <a href="#characters" class="btn">Get Started</a>
+      <div class="custom-audio">
+        <button id="play-pause">
+           ▶
+        </button>
+        <span id="audio-title">Stranger Things Theme</span>
+      </div>
+      <audio id="theme-audio">
+        <source src="audio/running_up_that_hill.mp3" type="audio/mp3">
+        Your browser does not support the audio element.
+      </audio>
+      </div>
+      <div class="right-poster">
+      <img src="background/home-bg.jpg" class="hero-img" alt="Stranger Things Background">
+      </div>
+    </div>
+  </section>
+  <section class="characters-section" id="characters">
+    <h2 class="char-heading">Main Characters</h2>
+    <div class="char-grid">
+    <div class="char-card" data-character="eleven">
+      <img src="Characters/Eleven/card.jpg" alt="Eleven" class="char-img">
+      <h3 class="char-name">Eleven</h3>
+      <p class="char-role">The Telekinetic Hero</p>
+      <button class="read-more-btn" data-character="eleven">Read More</button>
+    </div>
+
+     <div class="char-card" data-character="mike">
+      <img src="Characters/Mike/card.jpg" alt="Mike Wheeler" class="char-img">
+      <h3 class="char-name">Mike Wheeler</h3>
+      <p class="char-role">The Loyal Friend</p>
+      <button class="read-more-btn" data-character="mike">Read More</button>
+    </div>
+
+    <div class="char-card" data-character="dustin">
+      <img src="Characters/Dustin/card.jpg" alt="Dustin Henderson" class="char-img">
+      <h3 class="char-name">Dustin Henderson</h3>
+      <p class="char-role">The Genius</p>
+       <button class="read-more-btn" data-character="dustin">Read More</button>
+    </div>
+    <div class="char-card" data-character="lucas">
+      <img src="Characters/Lucas/card.jpg" alt="Lucas Sinclair" class="char-img">
+      <h3 class="char-name">Lucas Sinclair</h3>
+      <p class="char-role">The Brave Fighter</p>
+       <button class="read-more-btn" data-character="lucas">Read More</button>
+    </div>
+    <div class="char-card" data-character="will">
+      <img src="Characters/Will/card.jpg" alt="Will Byers" class="char-img">
+      <h3 class="char-name">Will Byers</h3>
+      <p class="char-role">The Upside Down Survivor</p>
+       <button class="read-more-btn" data-character="will">Read More</button>
+    </div>
+    <div class="char-card" data-character="max">
+      <img src="Characters/Max/card.jpg" alt="Max Mayfield" class="char-img">
+      <h3 class="char-name">Max Mayfield</h3>
+      <p class="char-role">The Skater Rebel</p>
+       <button class="read-more-btn" data-character="max">Read More</button>
+    </div>
+    <div class="char-card" data-character="jim">
+      <img src="Characters/Hopper/card.jpg" alt="Jim Hopper" class="char-img">
+      <h3 class="char-name">Jim Hopper</h3>
+      <p class="char-role">The Chief</p>
+       <button class="read-more-btn" data-character="hopper">Read More</button>
+    </div>
+    <div class="char-card" data-character="joyce">
+      <img src="Characters/Joyce/card.jpg" alt="Joyce Byers" class="char-img">
+      <h3 class="char-name">Joyce Byers</h3>
+      <p class="char-role">The Determined Mother</p>
+       <button class="read-more-btn" data-character="joyce">Read More</button>
+    </div>
+    <div class="char-card" data-character="nancy">
+      <img src="Characters/Nancy/card.jpg" alt="Nancy Wheeler" class="char-img">
+      <h3 class="char-name">Nancy Wheeler</h3>
+      <p class="char-role">The Investigator</p>
+       <button class="read-more-btn" data-character="nancy">Read More</button>
+    </div>
+    <div class="char-card" data-character="johnathan">
+      <img src="Characters/Johnathan/card.jpg" alt="Jonathan Byers" class="char-img">
+      <h3 class="char-name">Jonathan Byers</h3>
+      <p class="char-role">The Photographer</p>
+       <button class="read-more-btn" data-character="johnathan">Read More</button>
+    </div>
+    <div class="char-card" data-character="steve">
+      <img src="Characters/Steve/card.jpg" alt="Steve Harrington" class="char-img">
+      <h3 class="char-name">Steve Harrington</h3>
+      <p class="char-role">The Babysitter</p>
+       <button class="read-more-btn" data-character="steve">Read More</button>
+    </div>
+    <div class="char-card" data-character="robin">
+      <img src="Characters/Robin/card.jpg" alt="Robin Buckley" class="char-img">
+      <h3 class="char-name">Robin Buckley</h3>
+      <p class="char-role">The Sarcastic Friend</p>
+       <button class="read-more-btn" data-character="robin">Read More</button>
+    </div>
+    <div class="char-card">
+  <img src="Characters/Vecna/card.jpg" alt="Vecna" class="char-img">
+  <h3 class="char-name">Vecna</h3>
+  <p class="char-role">The Dark Sorcerer</p>
+  <button class="read-more-btn" data-character="vecna">Read More</button>
+</div>
+
+<div class="char-card">
+  <img src="Characters/Demogorgon/card.jpg" alt="Demogorgon" class="char-img">
+  <h3 class="char-name">Demogorgon</h3>
+  <p class="char-role">The Monster from the Upside Down</p>
+  <button class="read-more-btn" data-character="demogorgon">Read More</button>
+</div>
+
+<div class="char-card">
+  <img src="Characters/Billy/card.jpg" alt="Billy" class="char-img">
+  <h3 class="char-name">Billy Hargrover</h3>
+  <p class="char-role">The Troubled Bully</p>
+  <button class="read-more-btn" data-character="billy">Read More</button>
+</div>
+
+<div class="char-card">
+  <img src="Characters/Bernner/card.jpg" alt="Dr. Martin Brenner" class="char-img">
+  <h3 class="char-name">Dr. Martin Brenner</h3>
+  <p class="char-role">The Manipulative Scientist</p>
+  <button class="read-more-btn" data-character="brenner">Read More</button>
+</div>
+
+  </div>
+  </section>
+  <div class="modal" id="characterModal">
+       <div class="modal-content">
+        <span class="close">&times;</span>
+        <img src="" alt="" id="modal-img">
+        <h3 id="modal-name"></h3>
+        <p id="modal-role" class="char-role" style="padding-bottom:7px;"></p>
+        <p id="modal-desc"></p>
+       </div>
+  </div>
+
+  <section id="quiz" class="quiz-section">
+    <h2 class="quiz-heading">Which Stranger Things Character Are You?</h2>
+    <p class="quiz-subheading">Answer the questions and discover your Hawkins alter ego.</p>
+    
+    <!-- Start -->
+    <div id="quiz-start-screen" class="quiz-start-screen">
+      <button id="quiz-start" class="quiz-btn">Start Quiz</button>
+    </div>
+    <!-- Quiz Questions -->
+    <div class="quiz-container"id='quiz-container' style="display: none;">
+      <div class="quiz-progress" id="quiz-progress">Question 1 of 10</div>
+      <div class="quiz-question" id="quiz-question"></div>
+      <div class="quiz-options" id="quiz-options"></div>
+    </div>
+
+    <!-- Result -->
+    <div class="quiz-result" id="quiz-result" style="display: none;">
+      <img id="result-img" class="result-img" alt="">
+      <h3 id="result-name"></h3>
+      <p id="result-role"></p>
+      <p id="result-desc"></p>
+      <div class="result-actions">
+        <button id="quiz-restart" class="quiz-btn">Try Again</button>
+      </div>
+    </div>
+  </section>
+  
+  <section id="about" class="about-me">
+    <h2>About Me</h2>
+    <div class="about-me-content">
+      <div class="about-me-text">
+        <p>
+           Hi! I’m Yashi Yadav, a passionate web developer and Stranger Things fan. I love creating interactive and fun websites that bring stories to life. When I’m not coding, you’ll find me binge-watching Stranger Things, exploring new tech, or planning my next travel adventure.
+        </p>
+        <p>
+           This project is my way to celebrate one of my favorite shows and sharpen my skills. Thanks for stopping by—hope you enjoy your stay in Hawkins!
+        </p>
+      </div>
+      <div class="about-me-image">
+        <img src="myy.jpg" alt="Yashi">
+      </div>
+    </div>
+    <div  class="foot">
+    <h4 class="headi-4">Let's Connect</h4>
+    <div class="social-icons">
+      <a href="https://www.instagram.com/_silentedge7/?hl=en" target="_blank">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/yashi-yadav-6b9744316/" target="_blank">
+        <i class="fa-brands fa-linkedin-in"></i>
+      </a>
+    </div>
+    <p class="copy">© 2025 Yashi Yadav. All rights reserved.</p>
+    </div>
+  </section>
+  <script src="script.js"></script>
+</body> 
+</html>
